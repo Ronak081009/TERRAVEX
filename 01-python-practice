@@ -1,0 +1,39 @@
+# Interconverting weights - Kgs and Lbs
+weight=float(input("please enter your weight"))
+un=input('Please specify if the wight is in (K)g or (L)bs')
+if un.upper()=='K':
+    print("Your weight in lbs is",weight*2.205)
+elif un.upper()=='L':
+    print("your weight in kg is",weight*0.453592)
+else:
+    print("error try again!")
+print("Thanks for Trying")
+
+#Trying different list methods by creating a list named numbers
+numbers=[1,2,3,4,5,6]
+#Using Append
+numbers.append(6)
+print(numbers)
+#Using Insert
+numbers.insert(0,-1)
+print(numbers)
+#Checking if the number is present in list or not
+print(10 in numbers)
+print(4 in numbers)
+#Checking length of list
+print(len(numbers))
+
+# While loop
+# Choose a variable i
+numbers=[1,2,3,4,5,6]
+i=0
+while i<len(numbers):
+    print(numbers[i])
+    i=i+1
+
+# For Loops
+# Create a list "numbers"
+numbers=[1,2,3,4,5,6]
+# Using for loop for iterating items
+for items in numbers:
+    print(items)
